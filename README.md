@@ -52,7 +52,7 @@ This MCP server is designed specifically for AI coding agents like **OpenCode**,
 
 1. **Install the plugin:**
    ```bash
-   npm install -g android-mcp-server
+   npm install -g no-code-android-studio
    ```
 
 2. **Add to your OpenCode configuration:**
@@ -60,7 +60,7 @@ This MCP server is designed specifically for AI coding agents like **OpenCode**,
    {
      "mcpServers": {
        "android-dev": {
-         "command": "android-mcp-server",
+         "command": "no-code-android-studio",
          "args": ["--stdio"]
        }
      }
@@ -75,8 +75,8 @@ This MCP server is designed specifically for AI coding agents like **OpenCode**,
 ### Manual Installation
 
 ```bash
-git clone https://github.com/your-org/android-mcp-server
-cd android-mcp-server
+git clone https://github.com/your-org/no-code-android-studio
+cd no-code-android-studio
 npm install
 npm run build
 npm start -- --stdio
@@ -240,12 +240,12 @@ The plugin can automatically detect and fix common Android development issues:
 
 ### **Stdio Transport** (Default - for OpenCode/Claude Code)
 ```bash
-android-mcp-server --stdio
+no-code-android-studio --stdio
 ```
 
 ### **HTTP Transport** (for web clients)
 ```bash
-android-mcp-server --http 3000
+no-code-android-studio --http 3000
 ```
 
 ## 📊 **Benefits for AI Agents**
@@ -262,13 +262,13 @@ This plugin is designed to work seamlessly with OpenCode and similar AI coding a
 
 ```bash
 # Install globally
-npm install -g android-mcp-server
+npm install -g no-code-android-studio
 
 # Add to OpenCode config
 echo '{
   "mcpServers": {
     "android-dev": {
-      "command": "android-mcp-server", 
+      "command": "no-code-android-studio", 
       "args": ["--stdio"]
     }
   }

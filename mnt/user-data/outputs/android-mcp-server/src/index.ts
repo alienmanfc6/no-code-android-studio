@@ -12,7 +12,7 @@ import express from "express";
 import { AndroidMcpTools } from "./tools/AndroidMcpTools.js";
 import chalk from "chalk";
 
-const SERVER_NAME = "android-mcp-server";
+const SERVER_NAME = "no-code-android-studio";
 const SERVER_VERSION = "1.0.0";
 
 /**
@@ -79,7 +79,7 @@ function showHelp(): void {
   console.log(chalk.gray("Comprehensive Android development tools for AI coding agents\n"));
   
   console.log(chalk.bold("Usage:"));
-  console.log(chalk.gray("  android-mcp-server [options]\n"));
+  console.log(chalk.gray("  no-code-android-studio [options]\n"));
   
   console.log(chalk.bold("Options:"));
   console.log(chalk.gray("  --stdio          Start server with stdio transport (default)"));
@@ -103,10 +103,10 @@ function showHelp(): void {
   
   console.log(chalk.bold("Examples:"));
   console.log(chalk.gray("  # Start with stdio (for OpenCode, Claude Code, etc.)"));
-  console.log(chalk.gray("  android-mcp-server --stdio"));
+  console.log(chalk.gray("  no-code-android-studio --stdio"));
   console.log(chalk.gray(""));
   console.log(chalk.gray("  # Start HTTP server for web clients"));
-  console.log(chalk.gray("  android-mcp-server --http 3000"));
+  console.log(chalk.gray("  no-code-android-studio --http 3000"));
   console.log(chalk.gray(""));
 }
 

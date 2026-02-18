@@ -1,5 +1,5 @@
 {
-  "name": "android-mcp-server",
+  "name": "no-code-android-studio",
   "version": "1.0.0",
   "description": "MCP server providing comprehensive Android development tools with bundled SDK and ADB",
   "main": "dist/index.js",
@@ -53,6 +53,6 @@
     "node": ">=18.0.0"
   },
   "bin": {
-    "android-mcp-server": "./dist/index.js"
+    "no-code-android-studio": "./dist/index.js"
   }
 }
